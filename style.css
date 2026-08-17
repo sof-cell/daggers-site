@@ -1,0 +1,36 @@
+body{background-image: url("images/fon.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+h1{font-family:'Quantico',sans-serif;color:#ffd000;font-size:400%}
+.buttons{display:flex; flex-direction:column;align-items:center;gap:15px}
+.btn{display:block;width:250px;background:#ffd000;color:#081f4d;padding:15px 30px;margin:10px;border-radius:10px;text-decoration:none;font-weight:bold;text-align:center}
+.model{background:#102b66;width:80%;margin:30px auto;padding:20px;border-radius:15px}
+.model img{max-width:500px;width:100%}
+.side-images img {
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 10px;
+}
+
+.side-left {
+    left: 3%;
+}
+
+.side-right {
+    right: 3%;
+}
+header,
+.buttons {
+    position: relative;
+    z-index: 2;
+}
